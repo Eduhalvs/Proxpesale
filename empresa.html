@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProspexSale • Empresa</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .welcome-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 6px;
+    }
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue) 0%, var(--indigo) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <span class="brand-name">ProspexSale</span>
+      </div>
+      <nav>
+        <a class="navlink" href="index.html">Início</a>
+        <a class="navlink active" href="empresa.html" id="navEmpresa">Empresa</a>
+        <a class="navlink" href="oportunidades.html" id="navOps">Oportunidades</a>
+        <a class="navlink" href="publicar.html" id="navPublicar">Publicar</a>
+        <a class="navlink" href="login.html" id="navEntrar">Entrar</a>
+        <a class="navlink" href="cadastro.html" id="navCadastrar">Cadastre-se</a>
+      </nav>
+      <div id="userBox" class="userbox" style="display:none;">
+        <span class="pill" id="userEmail"></span>
+        <button id="btnLogout" class="btn danger" type="button">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-tag">Painel da Empresa</div>
+      <div class="welcome-bar">
+        <div class="avatar">🏢</div>
+        <div>
+          <h2>Bem-vinda de volta</h2>
+          <p class="sub" style="margin-top:2px;">Gerencie suas oportunidades e conecte-se aos melhores SDRs.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a href="publicar.html" class="btn gold">+ Publicar oportunidade</a>
+        <a href="oportunidades.html" class="btn">Ver marketplace</a>
+      </div>
+    </section>
+
+    <div class="grid grid-3 section">
+      <div class="card">
+        <h3>Publicadas</h3>
+        <div class="stat-value" id="totalPublicadas">0</div>
+        <p class="note">Oportunidades da sua conta</p>
+      </div>
+      <div class="card">
+        <h3>Status</h3>
+        <div class="value" style="margin-top:12px; font-size:15px; display:flex; align-items:center; gap:8px;">
+          <span class="status-dot"></span>
+          <span style="color:var(--green);">Conta ativa</span>
+        </div>
+        <p class="note">Perfil empresa liberado</p>
+      </div>
+      <div class="card">
+        <h3>Perfil</h3>
+        <div class="value" style="font-size:15px; margin-top:12px;">🏢 Empresa</div>
+        <p class="note">Publica demandas para SDRs</p>
+      </div>
+    </div>
+
+    <section class="hero section">
+      <h2>Minhas oportunidades</h2>
+      <p class="sub">Aqui aparecem somente as publicadas por você.</p>
+      <div id="listaMinhasOportunidades" class="grid grid-2" style="margin-top:20px;"></div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

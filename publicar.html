@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProspexSale • Publicar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <span class="brand-name">ProspexSale</span>
+      </div>
+      <nav>
+        <a class="navlink" href="index.html">Início</a>
+        <a class="navlink" href="oportunidades.html" id="navOps">Oportunidades</a>
+        <a class="navlink active" href="publicar.html" id="navPublicar">Publicar</a>
+        <a class="navlink" href="login.html" id="navEntrar">Entrar</a>
+        <a class="navlink" href="cadastro.html" id="navCadastrar">Cadastre-se</a>
+      </nav>
+      <div id="userBox" class="userbox" style="display:none;">
+        <span class="pill" id="userEmail"></span>
+        <button id="btnLogout" class="btn danger" type="button">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero auth" style="max-width:600px; margin-top:24px;">
+      <div class="hero-tag">Nova demanda</div>
+      <h2>Publicar oportunidade</h2>
+      <p class="sub">Preencha os dados e conecte-se a SDRs prontos para executar.</p>
+
+      <form id="formPublicar" class="form" style="margin-top:28px;">
+        <div class="field">
+          <label>Nome do projeto</label>
+          <input id="nomeProjeto" type="text" placeholder="Ex: Expansão Nordeste 2026" required />
+        </div>
+
+        <div class="field">
+          <label>Descrição</label>
+          <textarea id="descricao" placeholder="Descreva o projeto, o produto/serviço, o perfil do cliente ideal e os objetivos de prospecção..." required></textarea>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="field">
+            <label>Valor por lead (R$)</label>
+            <input id="valorLead" type="text" placeholder="Ex: R$ 150" required />
+          </div>
+          <div class="field">
+            <label>Região alvo</label>
+            <input id="regiao" type="text" placeholder="Ex: São Paulo — SP" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Prazo de entrega</label>
+          <input id="prazo" type="text" placeholder="Ex: 30 dias" required />
+        </div>
+
+        <div class="actions" style="margin-top:8px;">
+          <button class="btn gold" type="submit">Publicar oportunidade →</button>
+          <a class="btn" href="empresa.html">Cancelar</a>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

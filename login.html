@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProspexSale • Entrar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <span class="brand-name">ProspexSale</span>
+      </div>
+      <nav>
+        <a class="navlink" href="index.html">Início</a>
+        <a class="navlink" href="quem-somos.html">Quem somos</a>
+        <a class="navlink active" href="login.html" id="navEntrar">Entrar</a>
+        <a class="navlink" href="cadastro.html" id="navCadastrar">Cadastre-se</a>
+      </nav>
+      <div id="userBox" class="userbox" style="display:none;">
+        <span class="pill" id="userEmail"></span>
+        <button id="btnLogout" class="btn danger" type="button">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero auth" style="margin-top: 24px;">
+      <div class="hero-tag">Acesso seguro</div>
+      <h2>Bem-vindo de volta</h2>
+      <p class="sub">Entre com suas credenciais para acessar a plataforma.</p>
+
+      <form id="formLogin" class="form" style="margin-top:28px;">
+        <div class="field">
+          <label>Email</label>
+          <input id="loginEmail" type="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="field">
+          <label>Senha</label>
+          <input id="loginSenha" type="password" placeholder="••••••••" required />
+        </div>
+        <div class="field">
+          <label>Tipo de conta</label>
+          <select id="loginTipo" required>
+            <option value="">Selecione seu perfil</option>
+            <option value="empresa">🏢 Empresa</option>
+            <option value="sdr">⚡ SDR</option>
+          </select>
+        </div>
+        <div class="actions" style="margin-top:8px;">
+          <button class="btn gold" type="submit">Entrar →</button>
+          <a class="btn" href="cadastro.html">Criar conta</a>
+        </div>
+        <p class="note" id="loginMsg" style="margin-top:10px;"></p>
+      </form>
+
+      <footer class="footer">
+        <span>© 2026 ProspexSale</span>
+        <span>Eduardo Mariz Dev</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

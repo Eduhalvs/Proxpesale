@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProspexSale • Oportunidades</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <span class="brand-name">ProspexSale</span>
+      </div>
+      <nav>
+        <a class="navlink" href="index.html">Início</a>
+        <a class="navlink active" href="oportunidades.html" id="navOps">Oportunidades</a>
+        <a class="navlink" href="publicar.html" id="navPublicar">Publicar</a>
+        <a class="navlink" href="login.html" id="navEntrar">Entrar</a>
+        <a class="navlink" href="cadastro.html" id="navCadastrar">Cadastre-se</a>
+      </nav>
+      <div id="userBox" class="userbox" style="display:none;">
+        <span class="pill" id="userEmail"></span>
+        <button id="btnLogout" class="btn danger" type="button">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-tag">Marketplace</div>
+      <h2>Oportunidades abertas</h2>
+      <p class="sub">Todas as demandas publicadas por empresas na plataforma.</p>
+    </section>
+
+    <div id="listaOportunidades" class="grid grid-2 section"></div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
